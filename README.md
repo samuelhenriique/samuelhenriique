@@ -1,7 +1,7 @@
 # Samuel Henrique
 
 **Desenvolvedor Full Stack · PHP & Laravel · React & TypeScript · Python**  
-Criciúma, SC — Brasil
+Criciúma, SC - Brasil
 
 Desenvolvo aplicações web de ponta a ponta: APIs em PHP e Laravel, interfaces em React e TypeScript e a camada de dados por baixo. Hoje trabalho como desenvolvedor full stack em uma empresa de tecnologia, com migração de dados entre sistemas, integrações via API e ferramentas internas. Formado em Análise e Desenvolvimento de Sistemas pela UNESC.
 
