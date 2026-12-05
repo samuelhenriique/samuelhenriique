@@ -1,60 +1,11 @@
-<div align="center">
+### Samuel Henrique
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Samuel%20Henrique&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Brasil&descAlignY=58&descSize=18&animation=fadeIn" />
-</div>
+Desenvolvedor full stack em Criciúma, SC.
 
-## Sobre mim
+Crio aplicações web completas, do back-end em PHP, Laravel, Node.js e Python às interfaces em React e TypeScript. Formado em Análise e Desenvolvimento de Sistemas pela UNESC.
 
-Olá, eu sou o **Samuel Henrique**, desenvolvedor Full Stack em formação, focado em criar soluções funcionais, bem estruturadas e com boa experiência de uso.
+**Back-end** &nbsp; PHP · Laravel · Node.js · Python · Java  
+**Front-end** &nbsp; React · TypeScript · JavaScript · Tailwind  
+**Dados** &nbsp; PostgreSQL · SQL Server · MySQL
 
-Atualmente estudo **Análise e Desenvolvimento de Sistemas** e venho desenvolvendo projetos com tecnologias modernas para web, back-end e banco de dados.
-
-- Desenvolvedor Full Stack Web
-- Estudante de Análise e Desenvolvimento de Sistemas
-- Criciúma, Santa Catarina - Brasil
-- Contato: **samu.hwf@gmail.com**
-
-## Tecnologias
-
-### Front-end
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind" />
-</p>
-
-### Back-end
-
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,java,nodejs,mysql,postgres" />
-</p>
-
-### Ferramentas
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,docker,postman,linux" />
-</p>
-
-## Onde me encontrar
-
-<p>
-  <a href="https://www.linkedin.com/in/samuelwenceslau/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/samuelhenriique">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:samu.hwf@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/samuell.dev">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-</p>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" />
-
-**Obrigado por visitar meu perfil.**
-
-</div>
+[Portfólio](https://samuelhenrique.netlify.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/samuelwenceslau/) &nbsp;·&nbsp; [samu.hwf@gmail.com](mailto:samu.hwf@gmail.com)
