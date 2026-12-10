@@ -22,7 +22,7 @@ Desenvolvo aplicações web de ponta a ponta: APIs em PHP e Laravel, interfaces 
 | Projeto | O que faz | Stack |
 | --- | --- | --- |
 | [**VigIA**](https://github.com/samuelhenriique/VigIA) | Apoio operacional para registro e priorização de ocorrências: dashboard, mapa com viaturas e áreas de risco, alertas e sugestão de prioridade por IA. | React, Laravel, FastAPI, scikit-learn, PostGIS |
-| [**Café de Sexta**](https://github.com/samuelhenriique/miner-coffee) | Monta os grupos do café de sexta do time, evitando repetições, com trocas entre datas, backup em JSON e banner em PNG. | JavaScript, ES Modules, testes |
+| [**CoffeeLoop**](https://github.com/samuelhenriique/miner-coffee) | Monta os grupos do café de sexta do time, evitando repetições, com trocas entre datas, backup em JSON e banner em PNG. | JavaScript, ES Modules, testes |
 | **API de Tickets** *(privado)* | Envia apontamentos de horas em lote para a API de um sistema de helpdesk: lê um arquivo JSON, valida os campos, agrupa por ticket e data e respeita o limite de requisições. | Node.js, Axios, REST |
 | [**Sistema de Agendamento**](https://github.com/samuelhenriique/php_sistema_agendamento) | Agendamento em 3 etapas com validação em tempo real, painel administrativo, filtros e integração com WhatsApp. | PHP, MySQL, JavaScript |
 | [**Portfólio**](https://github.com/samuelhenriique/Portifolio) · [site](https://samuelhenrique.netlify.app/) | Meu site pessoal, com tema claro e escuro e projetos com filtro. | HTML, CSS, JavaScript |
